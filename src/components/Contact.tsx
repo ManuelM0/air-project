@@ -14,7 +14,14 @@ function Contact() {
           <h1 className="text-6xl pt-30 justify-center text-center ">
             Contattaci
           </h1>
-          <ul className="flex items-center p-5 md:flex-row font-bold w-screen font-[lato] fixed ml-[10%] shrink basis-auto justify-baseline z-30">
+          <ul className="flex items-center p-5 md:flex-row font-bold mt-10 font-[lato] fixed ml-[10%] shrink basis-auto justify-baseline z-30 border-2 rounded-3xl">
+            <ul className="flex-wrap ">
+              <li className="text-5xl px-6 w-100">Orari</li>
+              <li className="text-2xl px-7 w-100 text-gray-700 py-2">
+                6:30 - 21:30
+              </li>
+            </ul>
+
             <Link
               to="https://wa.me/?"
               className=" m-50 cursor-pointer group duration-800 "
@@ -25,7 +32,7 @@ function Contact() {
                 flexDirection: "row",
               }}
             >
-              <li className="group-hover:scale-110 duration-300  flex-1 text-center text-3xl flex items-center border-2 p-2 rounded-4xl">
+              <li className="group-hover:scale-110 duration-300  flex-1 text-center text-3xl flex items-center p-2">
                 <img src={Whatsapp} height={70} width={70} object-fit:fill />
                 334 089 8804
               </li>
@@ -40,7 +47,7 @@ function Contact() {
                 flexDirection: "row",
               }}
             >
-              <li className="group-hover:scale-110 duration-300  flex-1 text-center text-4xl flex items-center border-2 p-2 rounded-4xl">
+              <li className="group-hover:scale-110 duration-300  flex-1 text-center text-4xl flex items-center p-2">
                 <img src={Instagram} height={40} width={40} object-fit:fill />
                 Instagram
               </li>
@@ -55,14 +62,14 @@ function Contact() {
                 flexDirection: "row",
               }}
             >
-              <li className="group-hover:scale-110 duration-300  flex-1 text-center text-4xl flex items-center border-2 p-2 rounded-4xl">
+              <li className="group-hover:scale-110 duration-300  flex-1 text-center text-4xl flex items-center  p-2">
                 <img src={Facebook} height={40} width={40} object-fit:fill />
                 Facebook
               </li>
             </Link>
           </ul>
 
-          <ul className=" fixed w-75 h-full p-5 pt-10 -mt-24 bg-sky-100">
+          {/* <ul className=" fixed w-75 h-full p-5 pt-10 -mt-24 bg-sky-100">
             <li className="text-5xl px-6 w-100">Orari</li>
             <li className="text-2xl px-7 w-100 text-gray-700 py-2">
               6:30 - 21:30
@@ -77,7 +84,7 @@ function Contact() {
             <li className="text-2xl px-7 w-100 text-gray-700 py-2">
               olbianuoto@gmail.com
             </li>
-          </ul>
+          </ul> */}
         </div>
       </div>
     </body>
