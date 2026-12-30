@@ -11,18 +11,95 @@ function Contact() {
       <div>
         <Header></Header>
         <div className="relative h-screen w-screen bg-white -ml-4 bord">
-          <h1 className="text-6xl pt-30 justify-center text-center ">
+          <h1 className="text-8xl pt-30 justify-center text-center ">
             Contattaci
           </h1>
-          <ul className="flex items-center p-5 md:flex-row font-bold mt-10 font-[lato] fixed ml-[10%] shrink basis-auto justify-baseline z-30 border-2 rounded-3xl">
-            <ul className="flex-wrap ">
-              <li className="text-5xl px-6 w-100">Orari</li>
-              <li className="text-2xl px-7 w-100 text-gray-700 py-2">
+          <ul className="flex gap-300 font-bold mt-10 font-[lato] relative ml-[10%] shrink basis-auto justify-baseline z-30">
+            <ul className="flex-wrap">
+              <li className="text-8xl px-6 w-100">Orari</li>
+              <li className="text-4xl px-7 w-100 text-gray-700 py-2">
                 6:30 - 21:30
+              </li>
+              <li className="pl-5 pt-10 text-2xl w-100 text-gray-700 py-2">
+                <Link
+                  to="https://wa.me/?"
+                  className="cursor-pointer group duration-800 "
+                  target="_blank"
+                  style={{
+                    display: "flex",
+                    alignItems: "center",
+                    flexDirection: "row",
+                  }}
+                >
+                  <li className="group-hover:scale-110 duration-300  flex-1 text-center text-5xl flex items-center p-2">
+                    <img
+                      src={Whatsapp}
+                      height={50}
+                      width={50}
+                      object-fit:fill
+                    />
+                    334 089 8804
+                  </li>
+                </Link>
+              </li>
+              <li className="pl-5 text-2xl w-100 text-gray-700 py-2">
+                <Link
+                  to="https://www.instagram.com/air_sporting_club/"
+                  className="cursor-pointer group duration-800 "
+                  target="_blank"
+                  style={{
+                    display: "flex",
+                    alignItems: "center",
+                    flexDirection: "row",
+                  }}
+                >
+                  <li className="group-hover:scale-110 duration-300  flex-1 text-center text-5xl flex items-center p-2">
+                    <img
+                      src={Instagram}
+                      height={50}
+                      width={50}
+                      object-fit:fill
+                    />
+                    Air Sporting Club
+                  </li>
+                </Link>
+              </li>
+              <li className="pl-5 text-2xl w-100 text-gray-700 py-2">
+                <Link
+                  to="https://www.facebook.com/air.olbia"
+                  className="cursor-pointer group duration-800 "
+                  target="_blank"
+                  style={{
+                    display: "flex",
+                    alignItems: "center",
+                    flexDirection: "row",
+                  }}
+                >
+                  <li className="group-hover:scale-110 duration-300 flex-1 text-center text-5xl flex items-center p-2">
+                    <img
+                      src={Facebook}
+                      height={50}
+                      width={50}
+                      object-fit:fill
+                    />
+                    Air Sporting Club
+                  </li>
+                </Link>
+              </li>
+            </ul>
+            <ul>
+              <li className="text-5xl px-6 w-100">Dove Siamo</li>
+              <li className="text-2xl px-7 w-100 text-gray-700 py-2">
+                <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d896.4940720916825!2d9.506885649325584!3d40.906215731185014!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12d94addc7d48a15%3A0x5d6c803dee2f794d!2sAir%20Sporting%20Club%20Olbia%20-%20Palestra%20e%20Piscina!5e0!3m2!1sit!2sit!4v1798663600908!5m2!1sit!2sit"
+                  width="600"
+                  height="450"
+                  loading="lazy"
+                ></iframe>
               </li>
             </ul>
 
-            <Link
+            {/* <Link
               to="https://wa.me/?"
               className=" m-50 cursor-pointer group duration-800 "
               target="_blank"
@@ -66,7 +143,7 @@ function Contact() {
                 <img src={Facebook} height={40} width={40} object-fit:fill />
                 Facebook
               </li>
-            </Link>
+            </Link> */}
           </ul>
 
           {/* <ul className=" fixed w-75 h-full p-5 pt-10 -mt-24 bg-sky-100">
