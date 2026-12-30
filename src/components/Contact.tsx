@@ -25,7 +25,7 @@ function Contact() {
                 flexDirection: "row",
               }}
             >
-              <li className="group-hover:scale-110 duration-300  flex-1 text-center text-4xl flex items-center">
+              <li className="group-hover:scale-110 duration-300  flex-1 text-center text-3xl flex items-center border-2 p-2 rounded-4xl">
                 <img src={Whatsapp} height={70} width={70} object-fit:fill />
                 334 089 8804
               </li>
@@ -40,7 +40,7 @@ function Contact() {
                 flexDirection: "row",
               }}
             >
-              <li className="group-hover:scale-110 duration-300  flex-1 text-center text-4xl flex items-center">
+              <li className="group-hover:scale-110 duration-300  flex-1 text-center text-4xl flex items-center border-2 p-2 rounded-4xl">
                 <img src={Instagram} height={40} width={40} object-fit:fill />
                 Instagram
               </li>
@@ -55,7 +55,7 @@ function Contact() {
                 flexDirection: "row",
               }}
             >
-              <li className="group-hover:scale-110 duration-300  flex-1 text-center text-4xl flex items-center">
+              <li className="group-hover:scale-110 duration-300  flex-1 text-center text-4xl flex items-center border-2 p-2 rounded-4xl">
                 <img src={Facebook} height={40} width={40} object-fit:fill />
                 Facebook
               </li>
