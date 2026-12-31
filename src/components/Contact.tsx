@@ -22,7 +22,7 @@ function Contact() {
               </li>
               <li className="pl-5 pt-10 text-2xl w-100 text-gray-700 py-2">
                 <Link
-                  to="https://wa.me/?"
+                  to="https://wa.me/3440898804?"
                   className="cursor-pointer group duration-800 "
                   target="_blank"
                   style={{
@@ -88,7 +88,7 @@ function Contact() {
               </li>
             </ul>
             <ul>
-              <li className="text-5xl px-6 w-100">Dove Siamo</li>
+              <li className="text-8xl px-6 w-100">Dove Siamo</li>
               <li className="text-2xl px-7 w-100 text-gray-700 py-2">
                 <iframe
                   src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d896.4940720916825!2d9.506885649325584!3d40.906215731185014!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12d94addc7d48a15%3A0x5d6c803dee2f794d!2sAir%20Sporting%20Club%20Olbia%20-%20Palestra%20e%20Piscina!5e0!3m2!1sit!2sit!4v1798663600908!5m2!1sit!2sit"
