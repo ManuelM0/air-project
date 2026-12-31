@@ -23,12 +23,12 @@ function Home() {
         {/* <BannerCard></BannerCard> */}
       </div>
 
-      <div className="mt-40 flex gap-y-80 gap-x-130 flex-wrap md:grid-cols-2">
+      <div className="mt-40 flex gap-y-350 gap-x-130 flex-wrap md:grid-cols-2 relative">
         <div
           className="flex md:ml-30 gap-x-70 gap-y-200 relative w-fit h-screen mt-10 rounded-2xl bg-gray-100"
           style={{ userSelect: "none" }}
         >
-          <div className="x-max-200 mt-5 ml-5 mr-5 md:w-200 h-40 drop-shadow-2xl relative bg-white flex md:flex-col rounded-2xl">
+          <div className="x-max-200 mt-5 ml-5 mr-5 md:w-200 h-40 drop-shadow-2xl relative bg-white flex-wrap flex md:flex-cols-2 rounded-2xl">
             <h1 className="text-left pl-5 font-semibold pt-2 h-10 text-4xl font-robotomono">
               Attività
             </h1>
@@ -188,10 +188,10 @@ function Home() {
         {/*  */}
 
         <div
-          className="flex md:flex-row ml-30 gap-x-70 gap-y-200 relative w-fit h-200 mt-10 rounded-2xl bg-gray-100"
+          className="flex md:flex-row md:ml-30 gap-x-70 relative w-fit h-200 md:mt-10 rounded-2xl bg-gray-100"
           style={{ userSelect: "none" }}
         >
-          <div className="mt-5 ml-5 mr-5 w-200 h-40 drop-shadow-2xl relative bg-white flex flex-col rounded-2xl">
+          <div className="x-max-200 mt-5 ml-5 mr-5 md:w-200 h-40 drop-shadow-2xl relative bg-white flex-wrap flex md:flex-cols-2 rounded-2xl">
             <h1 className="text-left pl-5 font-semibold pt-2 h-10 text-4xl font-robotomono">
               Attività
             </h1>
