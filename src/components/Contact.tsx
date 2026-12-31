@@ -7,20 +7,28 @@ import Whatsapp from "../assets/Whatsapp.png";
 
 function Contact() {
   return (
-    <body className="h-screen items-baseline px-4  -ml-4 overflow-x-hidden relative font-[lato]">
+    <body className="h-screen items-baseline overflow-x-hidden relative font-[lato]">
       <div>
         <Header></Header>
-        <div className="relative h-screen w-screen bg-white -ml-4 bord">
-          <h1 className="text-8xl pt-30 justify-center text-center ">
+        <div className="relative h-screen bg-white">
+          <h1
+            className="text-8xl font-bold pt-50 justify-center text-center font-robotomono"
+            style={{ userSelect: "none" }}
+          >
             Contattaci
           </h1>
-          <ul className="flex gap-300 font-bold mt-10 font-[lato] relative ml-[10%] shrink basis-auto justify-baseline z-30">
+          <ul className="flex gap-250 font-bold mt-10 ml-20 mr-20 h-180 font-[lato] shrink basis-auto justify-center z-30 rounded-2xl bg-sky-100 font-robotomono">
             <ul className="flex-wrap">
-              <li className="text-8xl px-6 w-100">Orari</li>
-              <li className="text-4xl px-7 w-100 text-gray-700 py-2">
+              <li
+                className="text-8xl px-6 mt-10 w-100"
+                style={{ userSelect: "none" }}
+              >
+                Orari
+              </li>
+              <li className="text-5xl px-7 w-120 text-gray-700 py-2">
                 6:30 - 21:30
               </li>
-              <li className="pl-5 pt-10 text-2xl w-100 text-gray-700 py-2">
+              <li className="pl-5 pt-10 text-2xl w-120 text-gray-700 py-2">
                 <Link
                   to="https://wa.me/3440898804?"
                   className="cursor-pointer group duration-800 "
@@ -33,6 +41,8 @@ function Contact() {
                 >
                   <li className="group-hover:scale-110 duration-300  flex-1 text-center text-5xl flex items-center p-2">
                     <img
+                      className="mr-2"
+                      style={{ userSelect: "none" }}
                       src={Whatsapp}
                       height={50}
                       width={50}
@@ -42,7 +52,7 @@ function Contact() {
                   </li>
                 </Link>
               </li>
-              <li className="pl-5 text-2xl w-100 text-gray-700 py-2">
+              <li className="pl-5 text-2xl w-150 text-gray-700 py-2">
                 <Link
                   to="https://www.instagram.com/air_sporting_club/"
                   className="cursor-pointer group duration-800 "
@@ -53,8 +63,13 @@ function Contact() {
                     flexDirection: "row",
                   }}
                 >
-                  <li className="group-hover:scale-110 duration-300  flex-1 text-center text-5xl flex items-center p-2">
+                  <li
+                    className="group-hover:scale-110 duration-300  flex-1 text-center text-5xl flex items-center p-2 "
+                    style={{ userSelect: "none" }}
+                  >
                     <img
+                      className="mr-2"
+                      style={{ userSelect: "none" }}
                       src={Instagram}
                       height={50}
                       width={50}
@@ -64,7 +79,7 @@ function Contact() {
                   </li>
                 </Link>
               </li>
-              <li className="pl-5 text-2xl w-100 text-gray-700 py-2">
+              <li className="pl-5 text-2xl w-150 text-gray-700 py-2">
                 <Link
                   to="https://www.facebook.com/air.olbia"
                   className="cursor-pointer group duration-800 "
@@ -75,8 +90,13 @@ function Contact() {
                     flexDirection: "row",
                   }}
                 >
-                  <li className="group-hover:scale-110 duration-300 flex-1 text-center text-5xl flex items-center p-2">
+                  <li
+                    className="group-hover:scale-110 duration-300 flex-1 text-center text-5xl flex items-center p-2"
+                    style={{ userSelect: "none" }}
+                  >
                     <img
+                      className="mr-2"
+                      style={{ userSelect: "none" }}
                       src={Facebook}
                       height={50}
                       width={50}
@@ -88,7 +108,12 @@ function Contact() {
               </li>
             </ul>
             <ul>
-              <li className="text-8xl px-6 w-100">Dove Siamo</li>
+              <li
+                className="text-8xl px-6 mt-10 w-160"
+                style={{ userSelect: "none" }}
+              >
+                Dove Siamo
+              </li>
               <li className="text-2xl px-7 w-100 text-gray-700 py-2">
                 <iframe
                   src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d896.4940720916825!2d9.506885649325584!3d40.906215731185014!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12d94addc7d48a15%3A0x5d6c803dee2f794d!2sAir%20Sporting%20Club%20Olbia%20-%20Palestra%20e%20Piscina!5e0!3m2!1sit!2sit!4v1798663600908!5m2!1sit!2sit"

@@ -41,34 +41,34 @@ function Header() {
     <header className="header">
       <nav className="navbar">
         <div className="navbar-container " style={{ userSelect: "none" }}>
-          <ul className="flex items-center gap-10 p-5 md:flex-row bg-white font-bold w-screen shadow font-[lato] fixed -ml-4 shrink basis-auto justify-baseline z-30">
-            <li className="hover:scale-110 transition-all duration-300  relative cursor-pointer ml-2">
+          <ul className="flex items-center gap-20 p-5 md:flex-row bg-white font-bold w-screen  h-30 shadow font-robotomono fixed  shrink basis-auto justify-baseline z-30">
+            <li className=" transition-all  relative ml-2">
               <img src={logo} height={100} width={100} object-fit:fill />
             </li>
             <Link
               to="/air-project"
-              className=" -m-5 cursor-pointer w-20 h-21 group hover:bg-sky-100 duration-800 "
+              className=" -m-5 cursor-pointer w-20 h-30 group  duration-800 "
               style={{
                 display: "flex",
                 alignItems: "center",
                 flexDirection: "row",
               }}
             >
-              <li className="group-hover:scale-110 duration-400 flex-1 text-center">
+              <li className="group-hover:scale-110 duration-400 flex-1 text-center text-2xl">
                 Home
               </li>
             </Link>
             <Link
               to="/air-project/servizi"
-              className=" -m-5 cursor-pointer  w-32 h-21 group hover:bg-sky-100 duration-800 "
+              className=" -m-5 cursor-pointer  w-40 h-30 group  duration-800 "
               style={{
                 display: "flex",
                 alignItems: "center",
                 flexDirection: "row",
               }}
             >
-              <li className="group-hover:scale-110 duration-300  flex-1 text-center">
-                Servizi - Prezzi
+              <li className="group-hover:scale-110 duration-300 flex-1 text-center text-2xl">
+                Servizi
               </li>
             </Link>
             {/* <li
@@ -95,14 +95,14 @@ function Header() {
 
             <Link
               to="/air-project/contatti"
-              className=" -m-5 cursor-pointer w-23 h-12 group rounded-3xl border-2 hover:bg-black hover:text-white hover:border-black relative ml-auto mr-0.5 duration-800"
+              className=" -m-5 cursor-pointer w-50 h-12 group rounded-3xl border-2 hover:bg-black hover:text-white hover:border-black relative ml-auto mr-0.5 duration-800 "
               style={{
                 display: "flex",
                 alignItems: "center",
                 flexDirection: "row",
               }}
             >
-              <li className="flex-1 text-center ">Contattaci</li>
+              <li className="flex-1 text-center text-2xl">Contattaci</li>
             </Link>
           </ul>
         </div>

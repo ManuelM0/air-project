@@ -2,16 +2,278 @@
 //import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Header from "../components/Header";
 import BannerCard from "./BannerCard";
+import { Link } from "react-router-dom";
 
 //import Services from "../components/Services";
 //import { Link } from "react-router-dom";
 
 function Home() {
   return (
-    <body className="h-screen w-screen justify-center items-baseline gap-10 -ml-4  bg-gray-300 px-4 sm:grid-cols-3 overflow-x-hidden">
-      <div>
-        <Header></Header>
+    <body className="h-screen w-screen justify-center items-baseline gap-10  sm:grid-cols-3 overflow-x-hidden">
+      <Header></Header>
+      <div className="w-screen">
         <BannerCard></BannerCard>
+      </div>
+
+      <div className="flex md:flex-row flex-wrap gap-x-130">
+        <div
+          className="flex md:flex-row ml-30 gap-x-70 gap-y-200 relative w-fit h-screen mt-10 rounded-2xl bg-gray-100"
+          style={{ userSelect: "none" }}
+        >
+          <div className="mt-5 ml-5 mr-5 w-200 h-40 drop-shadow-2xl relative bg-white flex flex-col rounded-2xl">
+            <h1 className="text-left pl-5 font-semibold pt-2 h-10 text-4xl font-robotomono">
+              Attività
+            </h1>
+            <h2 className="text-left pl-5 font-semibold h-40 content text-4xl font-robotomono text-blue-600">
+              Nuoto
+            </h2>
+            <ul className="mt-30 relative flex flex-wrap gap-x-10 gap-y-10">
+              <li className="pr-10 h-fit w-fit drop-shadow-2xl relative bg-white flex flex-col rounded-2xl hover:scale-105 duration-400">
+                <h1 className="text-left pl-5 font-semibold pt-2 h-10 text-4xl font-robotomono text-blue-400 w-fit">
+                  Nuoto Libero
+                </h1>
+                <h2 className="text-left pl-5 font-semibold pt-4 h-10 text-2xl font-robotomono w-fit">
+                  Lun-Mer-Ven 6:45 - 13:00
+                </h2>
+                <h2 className="text-left pl-5 font-semibold pt-2 h-10 text-2xl font-robotomono w-fit">
+                  Mar-Gio 6:45 - 14:00
+                </h2>
+                <h2 className="text-left pl-5 font-semibold pt-2 h-10 text-2xl font-robotomono w-fit">
+                  Sabato 10:30 - 13:00
+                </h2>
+                <Link
+                  to="/air-project/contatti"
+                  className="mr-2 mb-5 cursor-pointer w-30 h-15 group rounded-2xl border-2 hover:bg-black hover:text-white hover:border-black relative ml-auto duration-800 "
+                  style={{
+                    display: "flex",
+                    alignItems: "center",
+                    flexDirection: "row",
+                  }}
+                >
+                  <li className="flex-1 text-center text-4xl">Info</li>
+                </Link>
+              </li>
+              <li className="pr-10 h-fit w-88 drop-shadow-2xl relative bg-white flex flex-col rounded-2xl  duration-400 hover:scale-105 ">
+                <h1 className="text-left pl-5 font-semibold pt-2 h-10 text-4xl font-robotomono text-blue-400 w-fit">
+                  Corso Adulti
+                </h1>
+                <h2 className="text-left pl-5 font-semibold pt-2 h-10 text-2xl font-robotomono w-fit"></h2>
+                <h2 className="text-left pl-5 font-semibold pt-2 h-10 text-2xl font-robotomono w-fit"></h2>
+                <h2 className="text-left pl-5 font-semibold pt-2 h-10 text-2xl font-robotomono w-fit"></h2>
+                <Link
+                  to="/air-project/contatti"
+                  className="mr-2 mb-5 cursor-pointer w-30 h-15 group rounded-2xl border-2 hover:bg-black hover:text-white hover:border-black relative ml-auto duration-800 "
+                  style={{
+                    display: "flex",
+                    alignItems: "center",
+                    flexDirection: "row",
+                  }}
+                >
+                  <li className="flex-1 text-center text-4xl">Info</li>
+                </Link>
+              </li>
+              <li className="pr-10 h-fit w-fit drop-shadow-2xl relative bg-white flex flex-col rounded-2xl  duration-400 hover:scale-105 ">
+                <h1 className="text-left pl-5 font-semibold pt-2 h-10 text-4xl font-robotomono text-blue-400 w-fit">
+                  Corso Bambini
+                </h1>
+                <h2 className="text-left pl-5 font-semibold pt-4 h-10 text-2xl font-robotomono w-fit">
+                  Sopra i 4 anni
+                </h2>
+                <h2 className="text-left pl-5 font-semibold pt-2 h-10 text-2xl font-robotomono w-fit"></h2>
+                <h2 className="text-left pl-5 font-semibold pt-2 h-10 text-2xl font-robotomono w-fit"></h2>
+                <Link
+                  to="/air-project/contatti"
+                  className="mr-2 mb-5 cursor-pointer w-30 h-15 group rounded-2xl border-2 hover:bg-black hover:text-white hover:border-black relative ml-auto duration-800 "
+                  style={{
+                    display: "flex",
+                    alignItems: "center",
+                    flexDirection: "row",
+                  }}
+                >
+                  <li className="flex-1 text-center text-4xl">Info</li>
+                </Link>
+              </li>
+              <li className="pr-10 h-fit w-104 drop-shadow-2xl relative bg-white flex flex-col rounded-2xl  duration-400 hover:scale-105 ">
+                <h1 className="text-left pl-5 font-semibold pt-2 h-10 text-4xl font-robotomono text-blue-400 w-fit">
+                  Nuoto Baby
+                </h1>
+                <h2 className="text-left pl-5 font-semibold pt-4 h-10 text-2xl font-robotomono w-fit">
+                  0 - 3 anni
+                </h2>
+                <h2 className="text-left pl-5 font-semibold pt-2 h-10 text-2xl font-robotomono w-fit"></h2>
+                <h2 className="text-left pl-5 font-semibold pt-2 h-10 text-2xl font-robotomono w-fit"></h2>
+                <Link
+                  to="/air-project/contatti"
+                  className="mr-2 mb-5 cursor-pointer w-30 h-15 group rounded-2xl border-2 hover:bg-black hover:text-white hover:border-black relative ml-auto duration-800"
+                  style={{
+                    display: "flex",
+                    alignItems: "center",
+                    flexDirection: "row",
+                  }}
+                >
+                  <li className="flex-1 text-center text-4xl">Info</li>
+                </Link>
+              </li>
+              <li className="pr-7 h-fit w-fit drop-shadow-2xl relative bg-white flex flex-col rounded-2xl  duration-400 hover:scale-105 ">
+                <h1 className="text-left pl-5 font-semibold pt-2 h-10 text-4xl font-robotomono text-blue-400 w-fit">
+                  AcquaGym
+                </h1>
+                <h2 className="text-left pl-5 font-semibold pt-4 h-10 text-2xl font-robotomono w-fit">
+                  Lun-Mer-Ven
+                </h2>
+                <h2 className="text-left pl-5  pt-2 h-10 text-2xl font-robotomono w-fit">
+                  Acqua Bassa 9:00/10:00/19:00
+                </h2>
+                <h2 className="text-left pl-5  pt-2 h-10 text-2xl font-robotomono w-fit">
+                  Acqua Alta 11:00
+                </h2>
+                <h2 className="text-left pl-5 font-semibold pt-2 h-10 text-2xl font-robotomono w-fit">
+                  Mar-Gio
+                </h2>
+                <h2 className="text-left pl-5  pt-2 h-10 text-2xl font-robotomono w-fit">
+                  Acqua Bassa 15:30/19:00
+                </h2>
+                <h2 className="text-left pl-5  pt-2 h-10 text-2xl font-robotomono w-fit">
+                  Acqua Alta 9:00
+                </h2>
+                <Link
+                  to="/air-project/contatti"
+                  className="mr-2 mb-5 cursor-pointer w-30 h-15 group rounded-2xl border-2 hover:bg-black hover:text-white hover:border-black relative ml-auto duration-800"
+                  style={{
+                    display: "flex",
+                    alignItems: "center",
+                    flexDirection: "row",
+                  }}
+                >
+                  <li className="flex-1 text-center text-4xl">Info</li>
+                </Link>
+              </li>
+              <li className="pr-10 h-fit w-fit drop-shadow-2xl relative bg-white flex flex-col rounded-2xl  duration-400 hover:scale-105 ">
+                <h1 className="text-left pl-5 font-semibold pt-2 h-10 text-4xl font-robotomono text-blue-400 w-fit">
+                  Hydrobike
+                </h1>
+                <h2 className="text-left pl-5 font-semibold pt-4 h-10 text-2xl font-robotomono w-fit">
+                  Lun-Mer-Ven 13:40
+                </h2>
+
+                <h2 className="text-left pl-5  pt-2 h-10 text-2xl font-robotomono w-fit"></h2>
+                <h2 className="text-left pl-5  pt-2 h-10 text-2xl font-robotomono w-fit"></h2>
+                <Link
+                  to="/air-project/contatti"
+                  className="mr-2 mb-5 cursor-pointer w-30 h-15 group rounded-2xl border-2 hover:bg-black hover:text-white hover:border-black relative ml-auto duration-800"
+                  style={{
+                    display: "flex",
+                    alignItems: "center",
+                    flexDirection: "row",
+                  }}
+                >
+                  <li className="flex-1 text-center text-4xl">Info</li>
+                </Link>
+              </li>
+            </ul>
+          </div>
+        </div>
+        {/*  */}
+        {/*  */}
+        {/*  */}
+        {/*  */}
+        {/*  */}
+
+        <div
+          className="flex md:flex-row ml-30 gap-x-70 gap-y-200 relative w-fit h-200 mt-10 rounded-2xl bg-gray-100"
+          style={{ userSelect: "none" }}
+        >
+          <div className="mt-5 ml-5 mr-5 w-200 h-40 drop-shadow-2xl relative bg-white flex flex-col rounded-2xl">
+            <h1 className="text-left pl-5 font-semibold pt-2 h-10 text-4xl font-robotomono">
+              Attività
+            </h1>
+            <h2 className="text-left pl-5 font-semibold h-40 content text-4xl font-robotomono text-orange-400">
+              Terra
+            </h2>
+            <ul className="mt-30 relative flex flex-wrap gap-x-10 gap-y-10">
+              <li className="pr-10 h-fit w-fit drop-shadow-2xl relative bg-white flex flex-col rounded-2xl hover:scale-105 duration-400">
+                <h1 className="text-left pl-5 font-semibold pt-2 h-10 text-4xl font-robotomono text-orange-300 w-fit">
+                  Sala Pesi
+                </h1>
+                <h2 className="text-left pl-5 font-semibold pt-2 h-10 text-2xl font-robotomono w-fit">
+                  Lun-Ven 6:30 - 21:45
+                </h2>
+                <h2 className="text-left pl-5 font-semibold pt-2 h-10 text-2xl font-robotomono w-fit">
+                  Sabato 6:45 - 19:00
+                </h2>
+                <h2 className="text-left pl-5 font-semibold pt-2 h-10 text-2xl font-robotomono w-fit"></h2>
+                <Link
+                  to="/air-project/contatti"
+                  className="mr-2 mb-5 cursor-pointer w-30 h-15 group rounded-2xl border-2 hover:bg-black hover:text-white hover:border-black relative ml-auto duration-800 "
+                  style={{
+                    display: "flex",
+                    alignItems: "center",
+                    flexDirection: "row",
+                  }}
+                >
+                  <li className="flex-1 text-center text-4xl">Info</li>
+                </Link>
+              </li>
+              <li className="pr-10 h-fit w-102 drop-shadow-2xl relative bg-white flex flex-col rounded-2xl  duration-400 hover:scale-105 ">
+                <h1 className="text-left pl-5 font-semibold pt-2 h-10 text-4xl font-robotomono text-orange-300 w-fit">
+                  Funzionale
+                </h1>
+                <h2 className="text-left pl-5 font-semibold pt-2 h-10 text-2xl font-robotomono w-fit"></h2>
+                <h2 className="text-left pl-5 font-semibold pt-2 h-10 text-2xl font-robotomono w-fit"></h2>
+                <h2 className="text-left pl-5 font-semibold pt-2 h-10 text-2xl font-robotomono w-fit"></h2>
+                <Link
+                  to="/air-project/contatti"
+                  className="mr-2 mb-5 cursor-pointer w-30 h-15 group rounded-2xl border-2 hover:bg-black hover:text-white hover:border-black relative ml-auto duration-800 "
+                  style={{
+                    display: "flex",
+                    alignItems: "center",
+                    flexDirection: "row",
+                  }}
+                >
+                  <li className="flex-1 text-center text-4xl">Info</li>
+                </Link>
+              </li>
+              <li className="pr-10 h-fit w-fit drop-shadow-2xl relative bg-white flex flex-col rounded-2xl  duration-400 hover:scale-105 ">
+                <h1 className="text-left pl-5 font-semibold pt-2 h-10 text-4xl font-robotomono text-orange-300 w-fit">
+                  Pilates
+                </h1>
+                <h2 className="text-left pl-5 font-semibold pt-2 h-10 text-2xl font-robotomono w-fit"></h2>
+                <h2 className="text-left pl-5 font-semibold pt-2 h-10 text-2xl font-robotomono w-fit"></h2>
+                <h2 className="text-left pl-5 font-semibold pt-2 h-10 text-2xl font-robotomono w-fit"></h2>
+                <Link
+                  to="/air-project/contatti"
+                  className="mr-2 mb-5 cursor-pointer w-30 h-15 group rounded-2xl border-2 hover:bg-black hover:text-white hover:border-black relative ml-auto duration-800 "
+                  style={{
+                    display: "flex",
+                    alignItems: "center",
+                    flexDirection: "row",
+                  }}
+                >
+                  <li className="flex-1 text-center text-4xl">Info</li>
+                </Link>
+              </li>
+              <li className="pr-10 h-fit w-89 drop-shadow-2xl relative bg-white flex flex-col rounded-2xl  duration-400 hover:scale-105 ">
+                <h1 className="text-left pl-5 font-semibold pt-2 h-10 text-4xl font-robotomono text-orange-300 w-fit">
+                  Yoga
+                </h1>
+                <h2 className="text-left pl-5 font-semibold pt-2 h-10 text-2xl font-robotomono w-fit"></h2>
+                <h2 className="text-left pl-5 font-semibold pt-2 h-10 text-2xl font-robotomono w-fit"></h2>
+                <h2 className="text-left pl-5 font-semibold pt-2 h-10 text-2xl font-robotomono w-fit"></h2>
+                <Link
+                  to="/air-project/contatti"
+                  className="mr-2 mb-5 cursor-pointer w-30 h-15 group rounded-2xl border-2 hover:bg-black hover:text-white hover:border-black relative ml-auto duration-800"
+                  style={{
+                    display: "flex",
+                    alignItems: "center",
+                    flexDirection: "row",
+                  }}
+                >
+                  <li className="flex-1 text-center text-4xl">Info</li>
+                </Link>
+              </li>
+            </ul>
+          </div>
+        </div>
       </div>
     </body>
   );
