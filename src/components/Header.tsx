@@ -41,7 +41,7 @@ function Header() {
     <header className="header">
       <nav className="navbar">
         <div className="navbar-container " style={{ userSelect: "none" }}>
-          <ul className="flex items-center gap-20 p-5 md:flex-row bg-white font-bold w-screen h-30 shadow font-robotomono fixed  shrink basis-auto justify-baseline z-30">
+          <ul className="flex items-center gap-20 p-5 md:flex-row bg-white font-bold w-full h-30 shadow font-robotomono fixed  shrink basis-auto justify-baseline z-30">
             <li className=" transition-all  relative ml-2">
               <img
                 draggable="false"

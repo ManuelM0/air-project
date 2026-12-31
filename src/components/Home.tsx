@@ -13,7 +13,6 @@ function Home() {
     <body className="h-screen w-screen justify-center items-baseline gap-10  sm:grid-cols-3 overflow-x-hidden">
       <Header></Header>
       <div className="h-250 w-full bg-[url(./Assets/Banner.png)] border-b bg-cover">
-        {" "}
         <img
           draggable="false"
           className="pt-50 pl-20"
