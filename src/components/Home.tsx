@@ -196,7 +196,7 @@ function Home() {
             <h1 className="text-left pl-5 font-semibold pt-2 h-10 text-4xl font-robotomono">
               Attività
             </h1>
-            <h2 className="text-left mt-2 pl-5font-semibold h-40 content text-4xl font-robotomono text-orange-500">
+            <h2 className="text-left mt-2 pl-5 font-semibold h-40 content text-4xl font-robotomono text-orange-500">
               Terra
             </h2>
             <ul className="mt-30 relative flex flex-wrap gap-x-10 gap-y-10">
