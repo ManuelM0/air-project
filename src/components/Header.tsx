@@ -88,8 +88,8 @@ function Header() {
               {tempo.toLocaleDateString("it-IT", options)} {Hours}:{Minutes}
             </li> */}
 
-            <li
-              className="apertura -m-5 w-23 h-12 group rounded-3xl border-2 relative ml-[70%] flex align-middle text-center {aperturaColor}"
+            {/* <li
+              className="apertura w-fit h-12 group rounded-3xl border-2  flex content-end text-center {aperturaColor}"
               style={{
                 display: "flex",
                 alignItems: "center",
@@ -97,7 +97,7 @@ function Header() {
               }}
             >
               {apertura}
-            </li>
+            </li> */}
 
             <Link
               to="/air-project/contatti"
