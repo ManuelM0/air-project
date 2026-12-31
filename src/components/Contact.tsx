@@ -7,7 +7,7 @@ import Whatsapp from "../assets/Whatsapp.png";
 
 function Contact() {
   return (
-    <body className="h-screen items-baseline overflow-x-hidden relative font-[lato]">
+    <body className="h-screen items-baseline overflow-x-hidden relative">
       <div>
         <Header></Header>
         <div className="relative h-screen bg-white">

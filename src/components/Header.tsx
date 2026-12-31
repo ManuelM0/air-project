@@ -41,9 +41,15 @@ function Header() {
     <header className="header">
       <nav className="navbar">
         <div className="navbar-container " style={{ userSelect: "none" }}>
-          <ul className="flex items-center gap-20 p-5 md:flex-row bg-white font-bold w-screen  h-30 shadow font-robotomono fixed  shrink basis-auto justify-baseline z-30">
+          <ul className="flex items-center gap-20 p-5 md:flex-row bg-white font-bold w-screen h-30 shadow font-robotomono fixed  shrink basis-auto justify-baseline z-30">
             <li className=" transition-all  relative ml-2">
-              <img src={logo} height={100} width={100} object-fit:fill />
+              <img
+                draggable="false"
+                src={logo}
+                height={150}
+                width={150}
+                object-fit:fill
+              />
             </li>
             <Link
               to="/air-project"
@@ -68,7 +74,7 @@ function Header() {
               }}
             >
               <li className="group-hover:scale-110 duration-300 flex-1 text-center text-2xl">
-                Servizi
+                Attività
               </li>
             </Link>
             {/* <li

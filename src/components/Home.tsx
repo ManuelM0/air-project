@@ -3,7 +3,8 @@
 import Header from "../components/Header";
 import BannerCard from "./BannerCard";
 import { Link } from "react-router-dom";
-
+import Banner from "../Assets/Banner.png";
+import Logo from "../Assets/AIR.png";
 //import Services from "../components/Services";
 //import { Link } from "react-router-dom";
 
@@ -11,11 +12,19 @@ function Home() {
   return (
     <body className="h-screen w-screen justify-center items-baseline gap-10  sm:grid-cols-3 overflow-x-hidden">
       <Header></Header>
-      <div className="w-screen">
-        <BannerCard></BannerCard>
+      <div className="h-250 w-full bg-[url(./Assets/Banner.png)] border-b bg-cover">
+        {" "}
+        <img
+          draggable="false"
+          className="pt-50 pl-20"
+          src={Logo}
+          width={600}
+          height={600}
+        ></img>
+        {/* <BannerCard></BannerCard> */}
       </div>
 
-      <div className="flex md:flex-row flex-wrap gap-x-130">
+      <div className=" mt-40 flex md:flex-row flex-wrap gap-x-130">
         <div
           className="flex md:flex-row ml-30 gap-x-70 gap-y-200 relative w-fit h-screen mt-10 rounded-2xl bg-gray-100"
           style={{ userSelect: "none" }}
@@ -24,7 +33,7 @@ function Home() {
             <h1 className="text-left pl-5 font-semibold pt-2 h-10 text-4xl font-robotomono">
               Attività
             </h1>
-            <h2 className="text-left pl-5 font-semibold h-40 content text-4xl font-robotomono text-blue-600">
+            <h2 className="text-left mt-2 pl-5 font-semibold h-40 content text-4xl font-robotomono text-blue-600">
               Nuoto
             </h2>
             <ul className="mt-30 relative flex flex-wrap gap-x-10 gap-y-10">
@@ -187,12 +196,12 @@ function Home() {
             <h1 className="text-left pl-5 font-semibold pt-2 h-10 text-4xl font-robotomono">
               Attività
             </h1>
-            <h2 className="text-left pl-5 font-semibold h-40 content text-4xl font-robotomono text-orange-400">
+            <h2 className="text-left mt-2 pl-5font-semibold h-40 content text-4xl font-robotomono text-orange-500">
               Terra
             </h2>
             <ul className="mt-30 relative flex flex-wrap gap-x-10 gap-y-10">
               <li className="pr-10 h-fit w-fit drop-shadow-2xl relative bg-white flex flex-col rounded-2xl hover:scale-105 duration-400">
-                <h1 className="text-left pl-5 font-semibold pt-2 h-10 text-4xl font-robotomono text-orange-300 w-fit">
+                <h1 className="text-left pl-5 font-semibold pt-2 h-10 text-4xl font-robotomono text-orange-400 w-fit">
                   Sala Pesi
                 </h1>
                 <h2 className="text-left pl-5 font-semibold pt-2 h-10 text-2xl font-robotomono w-fit">
@@ -215,7 +224,7 @@ function Home() {
                 </Link>
               </li>
               <li className="pr-10 h-fit w-102 drop-shadow-2xl relative bg-white flex flex-col rounded-2xl  duration-400 hover:scale-105 ">
-                <h1 className="text-left pl-5 font-semibold pt-2 h-10 text-4xl font-robotomono text-orange-300 w-fit">
+                <h1 className="text-left pl-5 font-semibold pt-2 h-10 text-4xl font-robotomono text-orange-400 w-fit">
                   Funzionale
                 </h1>
                 <h2 className="text-left pl-5 font-semibold pt-2 h-10 text-2xl font-robotomono w-fit"></h2>
@@ -234,7 +243,7 @@ function Home() {
                 </Link>
               </li>
               <li className="pr-10 h-fit w-fit drop-shadow-2xl relative bg-white flex flex-col rounded-2xl  duration-400 hover:scale-105 ">
-                <h1 className="text-left pl-5 font-semibold pt-2 h-10 text-4xl font-robotomono text-orange-300 w-fit">
+                <h1 className="text-left pl-5 font-semibold pt-2 h-10 text-4xl font-robotomono text-orange-400 w-fit">
                   Pilates
                 </h1>
                 <h2 className="text-left pl-5 font-semibold pt-2 h-10 text-2xl font-robotomono w-fit"></h2>
@@ -253,7 +262,7 @@ function Home() {
                 </Link>
               </li>
               <li className="pr-10 h-fit w-89 drop-shadow-2xl relative bg-white flex flex-col rounded-2xl  duration-400 hover:scale-105 ">
-                <h1 className="text-left pl-5 font-semibold pt-2 h-10 text-4xl font-robotomono text-orange-300 w-fit">
+                <h1 className="text-left pl-5 font-semibold pt-2 h-10 text-4xl font-robotomono text-orange-400 w-fit">
                   Yoga
                 </h1>
                 <h2 className="text-left pl-5 font-semibold pt-2 h-10 text-2xl font-robotomono w-fit"></h2>
