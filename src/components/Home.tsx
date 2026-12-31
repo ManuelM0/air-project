@@ -10,9 +10,9 @@ import Logo from "../Assets/AIR.png";
 
 function Home() {
   return (
-    <body className="h-screen w-screen justify-center items-baseline gap-10  sm:grid-cols-3 overflow-x-hidden">
+    <body className="h-screen md:w-full justify-center items-baseline gap-10 overflow-x-hidden">
       <Header></Header>
-      <div className="h-250 w-full bg-[url(./Assets/Banner.png)] border-b bg-cover">
+      <div className="h-250 w-100 md:w-full bg-[url(./Assets/Banner.png)] border-b bg-cover">
         <img
           draggable="false"
           className="pt-50 pl-20"
@@ -23,20 +23,20 @@ function Home() {
         {/* <BannerCard></BannerCard> */}
       </div>
 
-      <div className=" mt-40 flex md:flex-row flex-wrap gap-x-130">
+      <div className="mt-40 flex gap-y-80 gap-x-130 flex-wrap md:grid-cols-2">
         <div
-          className="flex md:flex-row ml-30 gap-x-70 gap-y-200 relative w-fit h-screen mt-10 rounded-2xl bg-gray-100"
+          className="flex md:ml-30 gap-x-70 gap-y-200 relative w-fit h-screen mt-10 rounded-2xl bg-gray-100"
           style={{ userSelect: "none" }}
         >
-          <div className="mt-5 ml-5 mr-5 w-200 h-40 drop-shadow-2xl relative bg-white flex flex-col rounded-2xl">
+          <div className="x-max-200 mt-5 ml-5 mr-5 md:w-200 h-40 drop-shadow-2xl relative bg-white flex md:flex-col rounded-2xl">
             <h1 className="text-left pl-5 font-semibold pt-2 h-10 text-4xl font-robotomono">
               Attività
             </h1>
-            <h2 className="text-left mt-2 pl-5 font-semibold h-40 content text-4xl font-robotomono text-blue-600">
+            <h2 className="text-left mt-2 pl-5 font-semibold h-40 text-4xl font-robotomono text-blue-600">
               Nuoto
             </h2>
-            <ul className="mt-30 relative flex flex-wrap gap-x-10 gap-y-10">
-              <li className="pr-10 h-fit w-fit drop-shadow-2xl relative bg-white flex flex-col rounded-2xl hover:scale-105 duration-400">
+            <ul className="mt-50 md:mt-30 relative flex flex-wrap md:grid-cols-2 gap-x-10 gap-y-10">
+              <li className=" pr-10 h-fit w-fit drop-shadow-2xl relative bg-white flex flex-col rounded-2xl hover:scale-105 duration-400">
                 <h1 className="text-left pl-5 font-semibold pt-2 h-10 text-4xl font-robotomono text-blue-400 w-fit">
                   Nuoto Libero
                 </h1>
