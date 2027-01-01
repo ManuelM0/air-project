@@ -11,9 +11,9 @@ import Footer from "./Footer";
 
 function Home() {
   return (
-    <body className="h-screen md:w-full justify-center items-baseline gap-10 overflow-x-hidden">
+    <body className="h-screen md:w-full justify-center items-baseline gap-10">
       <Header></Header>
-      <div className="h-100 md:h-250 bg-auto bg-position-[-80px] md:bg-position-[0] md:w-full bg-[url(./Assets/BannerMobile.png)] md:bg-[url(./Assets/Banner.png)] md:border-b md:bg-cover">
+      <div className="h-100 md:h-250 bg-auto bg-position-[-80px] md:bg-position-[0] md:w-full bg-[url(./Assets/BannerMobile.png)] md:bg-[url(./Assets/Banner.png)] md:border-b">
         <img
           draggable="false"
           className="md:pt-50 md:pl-20 scale-80 md:scale-100"
@@ -36,7 +36,7 @@ function Home() {
             <h2 className="text-left mt-2 pl-5 font-semibold h-40 text-4xl font-robotomono text-blue-600">
               Nuoto
             </h2>
-            <ul className="mt-20 md:mt-30 relative flex flex-wrap md:grid-cols-2 gap-x-10 gap-y-10">
+            <ul className="mt-20 md:mt-10 relative flex flex-wrap md:grid-cols-2 gap-x-10 gap-y-10">
               <li className="pr-10 pb-10 h-fit w-80 drop-shadow-2xl relative bg-white flex flex-col rounded-2xl hover:scale-105 duration-400">
                 <h1 className="text-left pl-5 font-semibold pt-2 h-fit text-4xl font-robotomono text-blue-400 w-fit">
                   Nuoto Libero
@@ -187,7 +187,7 @@ function Home() {
         {/*  */}
 
         <div
-          className="flex scale-80 md:scale-100 -ml-20 md:ml-0 md:gap-x-40 gap-y-200 relative w-fit h-300 mt-10 rounded-2xl bg-gray-100"
+          className="flex scale-80 md:scale-100 -ml-20 md:ml-0 relative w-fit h-300 rounded-2xl bg-gray-100"
           style={{ userSelect: "none" }}
         >
           <div className="x-max-200 mt-5 ml-5 mr-5 md:w-200 h-40 drop-shadow-2xl relative bg-white flex-wrap flex md:flex-cols-2 rounded-2xl">
@@ -197,7 +197,7 @@ function Home() {
             <h2 className="text-left mt-2 pl-5 font-semibold h-40 content text-4xl font-robotomono text-orange-500">
               Terra
             </h2>
-            <ul className="mt-20 md:mt-30 relative flex flex-wrap gap-x-10 gap-y-10">
+            <ul className="mt-20 md:mt-10 relative flex flex-wrap gap-x-10 gap-y-10">
               <Link
                 to="/air-project/salapesi"
                 className=""

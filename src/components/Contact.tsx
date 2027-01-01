@@ -10,7 +10,7 @@ function Contact() {
     <body className="h-screen items-baseline overflow-x-hidden relative">
       <div>
         <Header></Header>
-        <div className="scale-80 relative h-screen bg-white">
+        <div className="scale-80 md:scale-100 relative h-screen bg-white">
           <h1
             className=" text-white md:text-black md:text-8xl font-bold md:pt-50 justify-center text-center font-robotomono"
             style={{ userSelect: "none" }}
@@ -18,28 +18,27 @@ function Contact() {
             Contattaci
           </h1>
           <h1
-            className="pb-10 md:pt-10 text-left text-2xl md:text-4xl md:text-center font-semibold font-robotomono"
+            className="pb-10 -mt-20 md:mt-0 md:pt-10 text-left px-6 text-2xl md:text-3xl md:text-center font-semibold font-robotomono"
             style={{ userSelect: "none" }}
           >
-            Per prenotare una lezione o avere più informazioni, contattare la
-            segreteria
+            Contattaci per prenotare una lezione o avere più informazioni
           </h1>
-          <ul className=" gap-x-100 -ml-5 w-fit flex font-bold md:mt-10 md:-ml-40 h-250 shrink basis-auto z-30 rounded-2xl md:bg-sky-100 font-robotomono flex-wrap md:flex-none">
+          <ul className=" gap-x-100  w-fit md:w-full flex font-bold md:mt-10  h-250 rounded-2xl md:bg-sky-50 font-robotomono flex-wrap md:flex-none">
             <ul className="flex-wrap">
               <li
-                className="pb-10 md:pt-10 w-fit text-5xl md:text-8xl px-6 mt-10 md:w-100"
+                className="pb-10 md:pt-10 w-fit text-5xl md:text-6xl px-6  md:w-100"
                 style={{ userSelect: "none" }}
               >
                 Orari
               </li>
               <li
-                className="text-2xl md:text-5xl px-7  text-gray-700 py-2"
+                className="text-2xl md:text-4xl px-7 text-gray-700 py-2"
                 style={{ userSelect: "none" }}
               >
                 Lunedì - Venerdì: 6:30 - 21:45
               </li>
               <li
-                className="w-fit text-2xl md:text-5xl px-7 text-gray-700 py-2"
+                className="w-fit text-2xl md:text-4xl px-7 text-gray-700 py-2"
                 style={{ userSelect: "none" }}
               >
                 Sabato: 9:00 - 19:00
@@ -47,7 +46,7 @@ function Contact() {
               <li className="w-fit md:pl-5 md:pt-10 md:w-120 text-gray-700 py-2">
                 <Link
                   to="https://wa.me/3440898804?"
-                  className="cursor-pointer group duration-800 "
+                  className="cursor-pointer group duration-800"
                   target="_blank"
                   style={{
                     display: "flex",
@@ -55,7 +54,7 @@ function Contact() {
                     flexDirection: "row",
                   }}
                 >
-                  <li className="scale-80 md:scale-100 w-fit group-hover:scale-110 duration-300 flex-1 text-center text-4xl md:text-5xl flex items-center md:p-2">
+                  <li className="scale-80 md:scale-100 w-fit group-hover:scale-105 duration-300 flex-1 text-center text-3xl md:text-4xl flex items-center md:p-2">
                     <img
                       className="mr-2"
                       style={{ userSelect: "none" }}
@@ -80,7 +79,7 @@ function Contact() {
                   }}
                 >
                   <li
-                    className="scale-80 md:scale-100 w-fit group-hover:scale-110 duration-300  flex-1 text-center text-3xl md:text-5xl flex items-center md:p-2 "
+                    className="scale-80 md:scale-100 w-fit group-hover:scale-105 duration-300  flex-1 text-center text-3xl md:text-4xl flex items-center md:p-2 "
                     style={{ userSelect: "none" }}
                   >
                     <img
@@ -107,7 +106,7 @@ function Contact() {
                   }}
                 >
                   <li
-                    className="group-hover:scale-110 duration-300 flex-1 text-center text-3xl md:text-5xl flex items-center md:p-2"
+                    className="group-hover:scale-105 duration-300 flex-1 text-center text-3xl md:text-4xl flex items-center md:p-2"
                     style={{ userSelect: "none" }}
                   >
                     <img
@@ -123,9 +122,9 @@ function Contact() {
                 </Link>
               </li>
             </ul>
-            <ul className="">
+            <ul className="ml-auto">
               <li
-                className="w-fit text-5xl md:text-8xl px-6 -mt-50 md:mt-10"
+                className="w-fit text-5xl md:text-6xl px-6 -mt-50 md:mt-10"
                 style={{ userSelect: "none" }}
               >
                 Dove Siamo
@@ -134,7 +133,7 @@ function Contact() {
                 <h1>Ci trovi in </h1>
                 <h1>Via dei tornitori 5, Olbia</h1>
               </li>
-              <li className="hidden md:inline-flex px-7 text-gray-700 py-2">
+              <li className="hidden md:inline-flex px-7 text-gray-700 py-2 mt-10 ">
                 <iframe
                   src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d646.3716415859909!2d9.507331909161351!3d40.90654893650742!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12d94addc7d48a15%3A0x5d6c803dee2f794d!2sAir%20Sporting%20Club%20Olbia%20-%20Palestra%20e%20Piscina!5e1!3m2!1sit!2sit!4v1798825364879!5m2!1sit!2sit"
                   width="600"
