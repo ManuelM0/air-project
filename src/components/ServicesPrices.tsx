@@ -2,7 +2,7 @@ import React from "react";
 
 function ServicesPricesCard() {
   return (
-    <div className="font-[lato] bg-white w-screen h-screen overflow-y-auto -ml-4 pb-80 grid gap-10">
+    <div className="font-[lato] bg-white w-screen h-screen overflow-y-auto pb-80 grid gap-10">
       <div className="pt-30 font-semibold text-5xl px-20">ORARI</div>
       <div className="relative  bg-neutral-primary-soft shadow-xs rounded-base border-default w-300 h-48 top-5 left-20 border rounded-2xl bg-white overflow-x-hidden overflow-y-hidden">
         <table className="w-full text-sm text-left rtl:text-right text-body">

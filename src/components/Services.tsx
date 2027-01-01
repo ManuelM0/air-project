@@ -4,7 +4,7 @@ import ServicesCard from "./ServicesCard";
 
 function ServicesPrices() {
   return (
-    <body className="h-screen justify-center items-baseline -ml-4  gap-10  px-4 sm:grid-cols-3">
+    <body className="h-screen justify-center items-baseline  gap-10 sm:grid-cols-3 overflow-x-hidden">
       <div>
         <Header></Header>
         <ServicesCard></ServicesCard>
