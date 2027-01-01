@@ -7,7 +7,7 @@ function SalaPesi() {
     <body className="h-screen justify-center items-baseline  gap-10 sm:grid-cols-3 overflow-x-hidden font-robotomono">
       <Header></Header>
       <div className="w-screen h-100">
-        <div className="relative h-full bg-[url(./Assets/gymcardMobile.png)]">
+        <div className="relative bg-cover h-full bg-[url(./Assets/gymcardMobile.png)]">
           {" "}
           <div className="absolute w-50 mt-35 ml-25 border-8 border-white font-bold z-10  text-center text-3xl backdrop-blur-sm p-3 text-white">
             SALA PESI

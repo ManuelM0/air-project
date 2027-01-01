@@ -5,6 +5,7 @@ import BannerCard from "./BannerCard";
 import { Link } from "react-router-dom";
 import Banner from "../Assets/Banner.png";
 import Logo from "../Assets/AIR.png";
+import Footer from "./Footer";
 //import Services from "../components/Services";
 //import { Link } from "react-router-dom";
 
@@ -23,9 +24,9 @@ function Home() {
         {/* <BannerCard></BannerCard> */}
       </div>
 
-      <div className="scale-80 md:scale-80 w-screen h-200 flex md:gap-y-20 md:gap-x-60 flex-wrap md:grid-cols-2 relative">
+      <div className="scale-80 md:scale-80 w-screen h-full flex md:gap-y-20 md:gap-x-60 flex-wrap md:grid-cols-2 relative">
         <div
-          className="flex scale-80 md:scale-100 -ml-20 md:ml-0 relative w-fit pb-300 rounded-2xl bg-gray-100"
+          className="flex scale-80 md:scale-100 -ml-20 md:ml-0 relative w-fit h-300 rounded-2xl bg-gray-100"
           style={{ userSelect: "none" }}
         >
           <div className="x-max-200 mt-5 ml-5 mr-5 md:w-200 h-40 drop-shadow-2xl relative bg-white flex-wrap flex md:flex-cols-2 rounded-2xl">
@@ -186,7 +187,7 @@ function Home() {
         {/*  */}
 
         <div
-          className="flex scale-80 md:scale-100 -ml-20 md:ml-0 md:gap-x-40 gap-y-200 relative w-fit h-600 mt-10 rounded-2xl bg-gray-100"
+          className="flex scale-80 md:scale-100 -ml-20 md:ml-0 md:gap-x-40 gap-y-200 relative w-fit h-300 mt-10 rounded-2xl bg-gray-100"
           style={{ userSelect: "none" }}
         >
           <div className="x-max-200 mt-5 ml-5 mr-5 md:w-200 h-40 drop-shadow-2xl relative bg-white flex-wrap flex md:flex-cols-2 rounded-2xl">
@@ -280,6 +281,7 @@ function Home() {
           </div>
         </div>
       </div>
+      <Footer></Footer>
     </body>
   );
 }
