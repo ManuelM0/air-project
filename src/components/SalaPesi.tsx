@@ -22,9 +22,11 @@ function SalaPesi() {
         </ul>
         <ul className="relative p-10">
           <li className="py-2 text-orange-500 text-2xl">Benefici</li>
+          <li className="py-2 border-l-2 pl-2">
+            Allenamento personalizzato secondo obiettivi e capacità
+          </li>
           <li className="py-2 border-l-2 border-amber-500 pl-2">
-            Allenamento personalizzato secondo obiettivi e capacità Migliora
-            forza, resistenza, tono muscolare e mobilità
+            Migliora forza, resistenza, tono muscolare e mobilità
           </li>
           <li className="py-2 border-l-2 pl-2">
             Favorisce consapevolezza corporea e postura corretta
