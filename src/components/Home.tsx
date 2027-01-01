@@ -211,7 +211,7 @@ function Home() {
                 </h2>
                 <h2 className="text-left pl-5 font-semibold pt-2 h-10 text-2xl font-robotomono w-fit"></h2>
                 <Link
-                  to="/air-project/contatti"
+                  to="/air-project/salapesi"
                   className="mr-2 mb-5 cursor-pointer w-30 h-15 group rounded-2xl border-2 hover:bg-black hover:text-white hover:border-black relative ml-auto duration-800 "
                   style={{
                     display: "flex",

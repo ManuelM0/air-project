@@ -41,7 +41,7 @@ function Header() {
     <header className="header">
       <nav className="navbar">
         <div className="navbar-container " style={{ userSelect: "none" }}>
-          <ul className="flex items-center gap-10 md:gap-20 p-5 md:flex-row bg-white font-bold w-screen md:w-full h-30 shadow font-robotomono md:fixed shrink basis-auto justify-baseline z-30">
+          <ul className="flex items-center md:gap-20 p-5 md:flex-row bg-white font-bold w-screen md:w-full h-25 md:h-30 shadow font-robotomono md:fixed shrink basis-auto justify-baseline z-30">
             <li className="transition-all relative ml-2 hidden md:inline-flex">
               <img
                 draggable="false"
@@ -60,7 +60,7 @@ function Header() {
                 flexDirection: "row",
               }}
             >
-              <li className="group-hover:scale-110 duration-400 flex-1 text-center text-2xl">
+              <li className="pl-10 md:pl-0 group-hover:scale-110 duration-400 flex-1 text-center text-2xl">
                 Home
               </li>
             </Link>
@@ -73,7 +73,7 @@ function Header() {
                 flexDirection: "row",
               }}
             >
-              <li className="group-hover:scale-110 duration-300 flex-1 text-center text-2xl">
+              <li className=" hidden md:inline-flex group-hover:scale-110 duration-300 flex-1 text-center text-2xl">
                 Attività
               </li>
             </Link>
