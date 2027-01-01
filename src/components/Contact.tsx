@@ -10,29 +10,38 @@ function Contact() {
     <body className="h-screen items-baseline overflow-x-hidden relative">
       <div>
         <Header></Header>
-        <div className="relative h-screen bg-white">
+        <div className="scale-80 relative h-screen bg-white">
           <h1
             className=" text-white md:text-black md:text-8xl font-bold md:pt-50 justify-center text-center font-robotomono"
             style={{ userSelect: "none" }}
           >
             Contattaci
           </h1>
-          <h1 className="p-10 text-left md:text-4xl md:text-center font-semibold font-robotomono">
+          <h1
+            className="pb-10 md:pt-10 text-left text-2xl md:text-4xl md:text-center font-semibold font-robotomono"
+            style={{ userSelect: "none" }}
+          >
             Per prenotare una lezione o avere più informazioni, contattare la
             segreteria
           </h1>
-          <ul className="w-fit flex font-bold md:mt-10 md:ml-20 md:mr-20 h-180 shrink basis-auto z-30 rounded-2xl md:bg-sky-100 font-robotomono flex-wrap">
+          <ul className=" gap-x-100 -ml-5 w-fit flex font-bold md:mt-10 md:-ml-40 h-250 shrink basis-auto z-30 rounded-2xl md:bg-sky-100 font-robotomono flex-wrap md:flex-none">
             <ul className="flex-wrap">
               <li
-                className="w-fit text-5xl md:text-8xl px-6 mt-10 md:w-100"
+                className="pb-10 md:pt-10 w-fit text-5xl md:text-8xl px-6 mt-10 md:w-100"
                 style={{ userSelect: "none" }}
               >
                 Orari
               </li>
-              <li className="text-2xl md:text-5xl px-7  text-gray-700 py-2">
+              <li
+                className="text-2xl md:text-5xl px-7  text-gray-700 py-2"
+                style={{ userSelect: "none" }}
+              >
                 Lunedì - Venerdì: 6:30 - 21:45
               </li>
-              <li className="w-fit text-2xl md:text-5xl px-7 text-gray-700 py-2">
+              <li
+                className="w-fit text-2xl md:text-5xl px-7 text-gray-700 py-2"
+                style={{ userSelect: "none" }}
+              >
                 Sabato: 9:00 - 19:00
               </li>
               <li className="w-fit md:pl-5 md:pt-10 md:w-120 text-gray-700 py-2">
@@ -114,22 +123,26 @@ function Contact() {
                 </Link>
               </li>
             </ul>
-            {/* <ul className="">
+            <ul className="">
               <li
-                className="w-fit text-5xl md:text-8xl px-6 mt-10 md:w-160"
+                className="w-fit text-5xl md:text-8xl px-6 -mt-50 md:mt-10"
                 style={{ userSelect: "none" }}
               >
                 Dove Siamo
               </li>
-              <li className=" w-fit px-7 md:w-100 text-gray-700 py-2">
+              <li className="md:hidden text-left ml-6 text-3xl mt-10">
+                <h1>Ci trovi in </h1>
+                <h1>Via dei tornitori 5, Olbia</h1>
+              </li>
+              <li className="hidden md:inline-flex px-7 text-gray-700 py-2">
                 <iframe
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d188.46339861704934!2d9.507202262639138!3d40.906659340854695!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12d94addc7d48a15%3A0x5d6c803dee2f794d!2sAir%20Sporting%20Club%20Olbia%20-%20Palestra%20e%20Piscina!5e0!3m2!1sit!2sit!4v1798796819194!5m2!1sit!2sit"
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d646.3716415859909!2d9.507331909161351!3d40.90654893650742!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12d94addc7d48a15%3A0x5d6c803dee2f794d!2sAir%20Sporting%20Club%20Olbia%20-%20Palestra%20e%20Piscina!5e1!3m2!1sit!2sit!4v1798825364879!5m2!1sit!2sit"
                   width="600"
                   height="450"
                   loading="lazy"
                 ></iframe>
               </li>
-            </ul> */}
+            </ul>
 
             {/* <Link
               to="https://wa.me/?"

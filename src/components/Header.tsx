@@ -60,20 +60,20 @@ function Header() {
                 flexDirection: "row",
               }}
             >
-              <li className="pl-10 md:pl-0 group-hover:scale-110 duration-400 flex-1 text-center text-2xl">
+              <li className="pl-10 md:pl-0 group-hover:scale-110 duration-400 flex-1 text-center md:text-2xl">
                 Home
               </li>
             </Link>
             <Link
               to="/air-project/servizi"
-              className=" -m-5 cursor-pointer  w-40 h-30 group  duration-800 "
+              className="cursor-pointer group  duration-800 "
               style={{
                 display: "flex",
                 alignItems: "center",
                 flexDirection: "row",
               }}
             >
-              <li className=" hidden md:inline-flex group-hover:scale-110 duration-300 flex-1 text-center text-2xl">
+              <li className="hidden md:inline-flex group-hover:scale-110 duration-300 flex-1 text-center md:text-2xl">
                 Attività
               </li>
             </Link>
@@ -101,14 +101,14 @@ function Header() {
 
             <Link
               to="/air-project/contatti"
-              className=" -m-5 cursor-pointer w-50 h-12 group rounded-3xl border-2 hover:bg-black hover:text-white hover:border-black relative ml-auto mr-0.5 duration-800 "
+              className="cursor-pointer p-1 md:w-50 md:h-12 group rounded-3xl border-2 hover:bg-black hover:text-white hover:border-black relative ml-auto mr-0.5 duration-800"
               style={{
                 display: "flex",
                 alignItems: "center",
                 flexDirection: "row",
               }}
             >
-              <li className="flex-1 text-center text-2xl">Contattaci</li>
+              <li className="flex-1 text-center md:text-2xl">Contattaci</li>
             </Link>
           </ul>
         </div>

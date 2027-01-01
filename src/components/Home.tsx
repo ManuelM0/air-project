@@ -12,7 +12,7 @@ function Home() {
   return (
     <body className="h-screen md:w-full justify-center items-baseline gap-10 overflow-x-hidden">
       <Header></Header>
-      <div className=" h-200 md:h-250 bg-auto md:w-full bg-[url(./Assets/BannerMobile.png)] md:bg-[url(./Assets/Banner.png)] md:border-b md:bg-cover">
+      <div className=" h-100 md:h-250 bg-auto bg-position-[-80px] md:bg-position-[0] md:w-full bg-[url(./Assets/BannerMobile.png)] md:bg-[url(./Assets/Banner.png)] md:border-b md:bg-cover">
         <img
           draggable="false"
           className="md:pt-50 md:pl-20 scale-80 md:scale-100"
@@ -23,9 +23,9 @@ function Home() {
         {/* <BannerCard></BannerCard> */}
       </div>
 
-      <div className="scale-80 md:scale-100 w-screen -mt-140 md:mt-40 flex md:gap-y-20 gap-x-20 flex-wrap md:grid-cols-2 relative">
+      <div className="scale-80 md:scale-80 w-screen -mt-150 md:mt-0 flex md:gap-y-20 md:gap-x-60 flex-wrap md:grid-cols-2 relative">
         <div
-          className="flex scale-80 md:scale-100 -ml-20 md:ml-20  gap-y-200 relative w-fit h-600 mt-10 rounded-2xl bg-gray-100"
+          className="flex scale-80 md:scale-100 -ml-20 md:ml-0  gap-y-200 relative w-fit h-600 mt-10 rounded-2xl bg-gray-100"
           style={{ userSelect: "none" }}
         >
           <div className="x-max-200 mt-5 ml-5 mr-5 md:w-200 h-40 drop-shadow-2xl relative bg-white flex-wrap flex md:flex-cols-2 rounded-2xl">
