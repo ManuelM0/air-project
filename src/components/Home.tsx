@@ -23,9 +23,9 @@ function Home() {
         {/* <BannerCard></BannerCard> */}
       </div>
 
-      <div className="md:mt-40 flex md:gap-y-20 gap-x-130 flex-wrap md:grid-cols-2 relative">
+      <div className="md:mt-40 flex md:gap-y-20 gap-x-20 flex-wrap md:grid-cols-2 relative">
         <div
-          className="flex scale-80 md:scale-100 -ml-10 md:ml-30 gap-x-70 gap-y-200 relative w-fit h-600 mt-10 rounded-2xl bg-gray-100"
+          className="flex scale-80 md:scale-100 -ml-10 md:ml-20  gap-y-200 relative w-fit h-600 mt-10 rounded-2xl bg-gray-100"
           style={{ userSelect: "none" }}
         >
           <div className="x-max-200 mt-5 ml-5 mr-5 md:w-200 h-40 drop-shadow-2xl relative bg-white flex-wrap flex md:flex-cols-2 rounded-2xl">
@@ -188,7 +188,7 @@ function Home() {
         {/*  */}
 
         <div
-          className="flex scale-80 md:scale-100 md:flex-row -ml-10 md:ml-30 gap-x-70 relative md:w-fit h-400 md:mt-10 rounded-2xl bg-gray-100"
+          className="flex scale-80 md:scale-100 relative w-screen md:w-fit h-400 md:mt-10 rounded-2xl bg-gray-100"
           style={{ userSelect: "none" }}
         >
           <div className="x-max-200 mt-5 ml-5 mr-5 md:w-200 h-40 drop-shadow-2xl relative bg-white flex-wrap flex md:flex-cols-2 rounded-2xl">
