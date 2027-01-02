@@ -6,6 +6,8 @@ import Contact from "./components/Contact";
 import CorsoNuoto from "./components/CorsoNuoto";
 import SalaPesi from "./components/SalaPesi";
 import PrivacyPolicy from "./components/PrivacyPolicy";
+import { useEffect } from "react";
+import { useLocation } from "react-router-dom";
 
 function App() {
   return (
@@ -21,4 +23,7 @@ function App() {
     </BrowserRouter>
   );
 }
+useEffect(() => {
+  window.scrollTo(0, 0);
+}, [location.pathname]); // Trigger the effect when the pathname changes
 export default App;
