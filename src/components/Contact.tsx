@@ -10,23 +10,23 @@ function Contact() {
     <body className="h-screen items-baseline overflow-x-hidden relative">
       <div>
         <Header></Header>
-        <div className="scale-80 md:scale-100 relative h-screen bg-white">
+        <div className="scale-80 md:scale-100 relative h-screen">
           <h1
-            className=" text-white md:text-black md:text-8xl font-bold md:pt-50 justify-center text-center font-robotomono"
+            className="text-white md:text-white md:text-4xl font-bold md:pt-50 justify-center text-center font-robotomono"
             style={{ userSelect: "none" }}
           >
             Contattaci
           </h1>
           <h1
-            className="pb-10 -mt-20 md:mt-0 md:pt-10 text-left px-6 text-2xl md:text-3xl md:text-center font-semibold font-robotomono"
+            className="pb-10 -mt-20 md:mt-0 md:pt-0 text-left px-6 text-2xl md:text-4xl md:text-center font-semibold font-robotomono"
             style={{ userSelect: "none" }}
           >
             Contattaci per prenotare una lezione o avere più informazioni
           </h1>
-          <ul className=" gap-x-100  w-fit md:w-full flex font-bold md:mt-10  h-250 rounded-2xl md:bg-sky-50 font-robotomono flex-wrap md:flex-none">
+          <ul className="gap-x-100 w-fit md:w-full flex font-bold md:mt-10 h-250 rounded-2xl md:bg-sky-50 font-robotomono flex-wrap md:flex-none">
             <ul className="flex-wrap">
               <li
-                className="pb-10 md:pt-10 w-fit text-5xl md:text-6xl px-6  md:w-100"
+                className="pb-10 md:pt-10 w-fit text-5xl md:text-6xl px-6 md:w-100"
                 style={{ userSelect: "none" }}
               >
                 Orari
@@ -131,7 +131,20 @@ function Contact() {
               </li>
               <li className="md:hidden text-left ml-6 text-3xl mt-10">
                 <h1>Ci trovi in </h1>
-                <h1>Via dei tornitori 5, Olbia</h1>
+                <Link
+                  to="https://maps.app.goo.gl/WzgCNn6QrJAep8Qw9"
+                  className="cursor-pointer group duration-800 "
+                  target="_blank"
+                  style={{
+                    display: "flex",
+                    alignItems: "center",
+                    flexDirection: "row",
+                  }}
+                >
+                  <h1 className="underline decoration-dotted">
+                    Via dei tornitori 5 Olbia
+                  </h1>
+                </Link>
               </li>
               <li className="hidden md:inline-flex px-7 text-gray-700 py-2 mt-10 ">
                 <iframe

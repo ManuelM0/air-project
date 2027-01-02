@@ -97,10 +97,12 @@ function Footer() {
         </li>
       </ul>
       <ul className="md:ml-auto">
-        <li className="flex mt-5 md:-mt-13 pb-5 pl-5 md:mr-20 md:text-2xl">
+        <li className="w-fit flex mt-5 md:-mt-13 pb-5 pl-5 md:mr-20 md:text-2xl text-sm">
           Palinsesto
         </li>
-        <li className="flex pb-5 pl-5 md:mr-20 md:text-2xl">Lavora con noi</li>
+        <li className="w-fit flex pb-5 pl-5 md:mr-20 md:text-2xl text-sm">
+          Lavora con noi
+        </li>
         <Link
           to="/air-project/privacy"
           className="cursor-pointer group duration-800"
@@ -111,7 +113,7 @@ function Footer() {
             flexDirection: "row",
           }}
         >
-          <li className="flex pb-5 pl-5 mr-20 md:mr-20 md:text-2xl">
+          <li className="w-fit flex mt-5 md:-mt-2 pb-5 pl-5 md:mr-20 md:text-2xl text-sm">
             Informativa sulla privacy
           </li>
         </Link>
