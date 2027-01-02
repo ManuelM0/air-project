@@ -24,19 +24,19 @@ function Home() {
         {/* <BannerCard></BannerCard> */}
       </div>
 
-      <div className="scale-70 md:scale-80 w-screen h-full flex md:gap-y-20 md:gap-x-60 flex-wrap md:grid-cols-2 relative">
+      <div className="scale-70 md:scale-80 w-screen -mt-100 md:mt-0 h-full flex md:gap-y-20 md:gap-x-60 flex-wrap md:grid-cols-2 relative">
         <div
-          className="flex md:mr-auto relative w-fit h-[120rem] md:h-[80rem] rounded-2xl bg-gray-100"
+          className="flex md:mr-auto relative w-fit h-[100rem] md:h-[80rem] rounded-2xl bg-gray-100"
           style={{ userSelect: "none" }}
         >
-          <div className="x-max-200 mt-5 ml-5 mr-5 md:w-170 h-30 drop-shadow-2xl relative bg-white flex-wrap flex rounded-2xl">
-            <h1 className="text-left pl-5 font-semibold pt-2 h-10 text-4xl font-robotomono">
+          <div className="x-max-200 mt-5 ml-5 mr-5 md:w-170 h-25 md:h-30 drop-shadow-2xl relative bg-white flex-wrap flex rounded-2xl">
+            <h1 className="text-left pl-5 font-semibold pt-2 h-10  text-2xl md:text-4xl font-robotomono">
               Attività
             </h1>
-            <h2 className="text-left mt-2 pl-5 font-semibold h-40 text-4xl font-robotomono text-blue-600">
+            <h2 className="text-left mt-2 pl-5 font-semibold h-40 text-2xl md:text-4xl font-robotomono text-blue-600">
               Nuoto
             </h2>
-            <ul className="mt-5 md:mt-2 relative flex flex-wrap md:grid-cols-2 gap-x-10 gap-y-10">
+            <ul className="md:mt-2 relative flex flex-wrap md:grid-cols-2 gap-x-10 gap-y-10">
               <li className="pr-10 pb-10 h-fit w-90 md:w-80 drop-shadow-2xl relative bg-white flex flex-col rounded-2xl hover:scale-105 duration-400">
                 <h1 className="text-left pl-5 font-semibold pt-2 h-fit text-2xl md:text-4xl font-robotomono text-blue-400 w-fit">
                   Nuoto Libero
@@ -76,17 +76,17 @@ function Home() {
                 </h2>
               </li>
               <li className="pr-10 pb-10 h-20 w-90 md:w-80 drop-shadow-2xl relative bg-white flex flex-col rounded-2xl hover:scale-105 duration-400">
-                <h1 className="text-left pl-5 font-semibold pt-2 h-10 text-4xl font-robotomono text-blue-400 w-fit">
+                <h1 className="text-left pl-5 font-semibold pt-2 h-10 text-2xl md:text-4xl font-robotomono text-blue-400 w-fit">
                   AcquaGym
                 </h1>
               </li>
               <li className="md:ml-auto pr-10 pb-10 h-20 w-90 md:w-80 drop-shadow-2xl relative bg-white flex flex-col rounded-2xl hover:scale-105 duration-400">
-                <h1 className="text-left pl-5 font-semibold pt-2 h-10 text-4xl font-robotomono text-blue-400 w-fit">
+                <h1 className="text-left pl-5 font-semibold pt-2 h-10 text-2xl md:text-4xl font-robotomono text-blue-400 w-fit">
                   Hydrobike
                 </h1>
               </li>
               <li className="pr-10 pb-10 h-fit w-90 md:w-80 drop-shadow-2xl relative bg-white flex flex-col rounded-2xl hover:scale-105 duration-400">
-                <h1 className="text-left pl-5 font-semibold pt-2 w-fit text-4xl font-robotomono text-blue-400 h-fit">
+                <h1 className="text-left pl-5 font-semibold pt-2 w-fit text-2xl md:text-4xl font-robotomono text-blue-400 h-fit">
                   Nuoto Gestanti
                 </h1>
                 {/* <h2 className="text-left pl-5 font-semibold pt-4 h-fit text-2xl font-robotomono w-fit">
@@ -94,7 +94,7 @@ function Home() {
                 </h2> */}
               </li>
               <li className="md:ml-auto pr-10 pb-10 h-fit w-90 md:w-80 drop-shadow-2xl relative bg-white flex flex-col rounded-2xl hover:scale-105 duration-400">
-                <h1 className="text-left pl-5 font-semibold pt-2 h-fit text-4xl font-robotomono text-blue-400 w-fit">
+                <h1 className="text-left pl-5 font-semibold pt-2 h-fit text-2xl md:text-4xl font-robotomono text-blue-400 w-fit">
                   Swim Training
                 </h1>
                 {/* <h2 className="text-left pl-5 font-semibold pt-4 h-fit text-2xl font-robotomono w-fit">
@@ -105,7 +105,7 @@ function Home() {
                 </h2> */}
               </li>
               <li className="pr-10 pb-10 h-fit w-90 md:w-80 drop-shadow-2xl relative bg-white flex flex-col rounded-2xl hover:scale-105 duration-400">
-                <h1 className="text-left pl-5 font-semibold pt-2 h-fit text-4xl font-robotomono text-blue-400 w-fit">
+                <h1 className="text-left pl-5 font-semibold pt-2 h-fit text-2xl md:text-4xl font-robotomono text-blue-400 w-fit">
                   Nuoto Master
                 </h1>
                 {/* <h2 className="text-left pl-5 font-semibold pt-4 h-fit text-2xl font-robotomono w-fit">
@@ -113,12 +113,12 @@ function Home() {
                 </h2> */}
               </li>
               <li className="md:ml-auto pr-10 pb-10 h-fit w-90 md:w-80 drop-shadow-2xl relative bg-white flex flex-col rounded-2xl hover:scale-105 duration-400">
-                <h1 className="text-left pl-5 font-semibold pt-2 h-fit text-4xl font-robotomono text-blue-400 w-fit">
+                <h1 className="text-left pl-5 font-semibold pt-2 h-fit text-2xl md:text-4xl font-robotomono text-blue-400 w-fit">
                   Nuoto Agonistico
                 </h1>
               </li>
               <li className="md:ml-auto pr-10 pb-10 h-fit w-90 md:w-80 drop-shadow-2xl relative bg-white flex flex-col rounded-2xl hover:scale-105 duration-400">
-                <h1 className="text-left pl-5 font-semibold pt-2 h-fit text-4xl font-robotomono text-blue-400 w-fit">
+                <h1 className="text-left pl-5 font-semibold pt-2 h-fit text-2xl md:text-4xl font-robotomono text-blue-400 w-fit">
                   idrokinesi Terapia
                 </h1>
               </li>
@@ -127,17 +127,17 @@ function Home() {
         </div>
 
         <div
-          className="md:pl-0 md:pr-0 flex mt-20 md:mt-0 md:ml-auto relative h-[120rem] md:w-fit md:h-[80rem] rounded-2xl bg-gray-100"
+          className="md:pl-0 md:pr-0 flex mt-20 md:mt-0 md:ml-auto relative md:w-fit h-[100rem] md:h-[80rem] rounded-2xl bg-gray-100"
           style={{ userSelect: "none" }}
         >
-          <div className="x-max-200 mt-5 ml-5 mr-5 md:w-170 h-30 drop-shadow-2xl relative bg-white flex-wrap flex md:flex-cols-2 rounded-2xl">
-            <h1 className="text-left pl-5 font-semibold pt-2 h-10 text-4xl font-robotomono">
+          <div className="x-max-200 mt-5 ml-5 mr-5 md:w-170 h-25 drop-shadow-2xl relative bg-white flex-wrap flex md:flex-cols-2 rounded-2xl">
+            <h1 className="text-left pl-5 font-semibold pt-2 h-10 text-2xl md:text-4xl font-robotomono">
               Attività
             </h1>
-            <h2 className="text-left mt-2 pl-5 font-semibold h-40 text-4xl font-robotomono text-orange-500">
+            <h2 className="text-left mt-2 pl-5 font-semibold h-40 text-2xl md:text-4xl font-robotomono text-orange-500">
               Terra
             </h2>
-            <ul className="mt-5 md:mt-2 relative flex flex-wrap gap-x-10 gap-y-10">
+            <ul className="md:mt-2 relative flex flex-wrap gap-x-10 gap-y-10">
               <Link
                 to="/air-project/salapesi"
                 className=""
@@ -148,59 +148,59 @@ function Home() {
                 }}
               >
                 <li className="pr-5 h-fit w-80 drop-shadow-2xl relative bg-white flex flex-col rounded-2xl hover:scale-105 duration-400">
-                  <h1 className="text-left pl-5 font-semibold pt-2 h-fit text-4xl font-robotomono text-orange-400 w-fit">
+                  <h1 className="text-left pl-5 font-semibold pt-2 h-fit text-2xl md:text-4xl font-robotomono text-orange-400 w-fit">
                     Sala Pesi
                   </h1>
-                  <h2 className="text-left pl-5 font-semibold pt-2 h-fit text-2xl font-robotomono w-fit">
+                  <h2 className="text-left pl-5 font-semibold pt-2 h-fit text-2xl md:text-4xl font-robotomono w-fit">
                     Lun-Ven 6:30 - 21:45
                   </h2>
-                  <h2 className="text-left pl-5 pb-5 font-semibold pt-2 h-fit text-2xl font-robotomono w-fit">
+                  <h2 className="text-left pl-5 pb-5 font-semibold pt-2 h-fit text-2xl md:text-4xl font-robotomono w-fit">
                     Sabato 6:45 - 19:00
                   </h2>
                 </li>
               </Link>
               <li className="pr-10 pb-10 h-20 w-80 drop-shadow-2xl relative bg-white flex flex-col rounded-2xl hover:scale-105 duration-400">
-                <h1 className="text-left pl-5 font-semibold pt-2 h-fit text-4xl font-robotomono text-orange-400 w-fit">
+                <h1 className="text-left pl-5 font-semibold pt-2 h-fit text-2xl md:text-4xl font-robotomono text-orange-400 w-fit">
                   Funzionale
                 </h1>
               </li>
               <li className="pr-10 pb-10 h-fit w-80 drop-shadow-2xl relative bg-white flex flex-col rounded-2xl hover:scale-105 duration-400">
-                <h1 className="text-left pl-5 font-semibold pt-2 h-fit text-4xl font-robotomono text-orange-400 w-fit">
+                <h1 className="text-left pl-5 font-semibold pt-2 h-fit text-2xl md:text-4xl font-robotomono text-orange-400 w-fit">
                   Pilates
                 </h1>
               </li>
               <li className="pr-10 pb-10 h-fit w-80 drop-shadow-2xl relative bg-white flex flex-col rounded-2xl hover:scale-105 duration-400">
-                <h1 className="text-left pl-5 font-semibold pt-2 h-fit text-4xl font-robotomono text-orange-400 w-fit">
+                <h1 className="text-left pl-5 font-semibold pt-2 h-fit text-2xl md:text-4xl font-robotomono text-orange-400 w-fit">
                   Yoga
                 </h1>
               </li>
               <li className="pr-10 pb-10 h-fit w-80 drop-shadow-2xl relative bg-white flex flex-col rounded-2xl hover:scale-105 duration-400">
-                <h1 className="text-left pl-5 font-semibold pt-2 h-fit text-4xl font-robotomono text-orange-400 w-fit">
+                <h1 className="text-left pl-5 font-semibold pt-2 h-fit text-2xl md:text-4xl font-robotomono text-orange-400 w-fit">
                   Piloga
                 </h1>
               </li>
               <li className="pr-10 pb-10 h-fit w-80 drop-shadow-2xl relative bg-white flex flex-col rounded-2xl hover:scale-105 duration-400">
-                <h1 className="text-left pl-5 font-semibold pt-2 h-fit text-4xl font-robotomono text-orange-400 w-fit">
+                <h1 className="text-left pl-5 font-semibold pt-2 h-fit text-2xl md:text-4xl font-robotomono text-orange-400 w-fit">
                   Total Body
                 </h1>
               </li>
               <li className="pr-10 pb-10 h-fit w-80 drop-shadow-2xl relative bg-white flex flex-col rounded-2xl hover:scale-105 duration-400">
-                <h1 className="text-left pl-5 font-semibold pt-2 h-fit text-4xl font-robotomono text-orange-400 w-fit">
+                <h1 className="text-left pl-5 font-semibold pt-2 h-fit text-2xl md:text-4xl font-robotomono text-orange-400 w-fit">
                   Ginnastica Posturale
                 </h1>
               </li>
               <li className="x-max-200 w-full md:w-170 h-30 drop-shadow-2xl relative bg-white flex-wrap flex rounded-2xl">
-                <h1 className="text-center pl-5 pr-5 font-semibold pt-2 h-10 text-4xl font-robotomono">
+                <h1 className="text-center pl-5 pr-5 font-semibold pt-2 h-10 text-2xl md:text-4xl font-robotomono">
                   Discipline
                 </h1>
               </li>
               <li className="pr-10 pb-10 h-fit w-80 drop-shadow-2xl relative bg-white flex flex-col rounded-2xl hover:scale-105 duration-400">
-                <h1 className="text-left pl-5 font-semibold pt-2 h-fit text-4xl font-robotomono text-orange-400 w-fit">
+                <h1 className="text-left pl-5 font-semibold pt-2 h-fit text-2xl md:text-4xl font-robotomono text-orange-400 w-fit">
                   Pilates/Yoga
                 </h1>
               </li>
               <li className="pr-10 pb-10 h-fit w-80 drop-shadow-2xl relative bg-white flex flex-col rounded-2xl hover:scale-105 duration-400">
-                <h1 className="text-left pl-5 font-semibold pt-2 h-fit text-4xl font-robotomono text-orange-400 w-fit">
+                <h1 className="text-left pl-5 font-semibold pt-2 h-fit text-2xl md:text-4xl font-robotomono text-orange-400 w-fit">
                   Brasilian Jujitsu
                 </h1>
               </li>
