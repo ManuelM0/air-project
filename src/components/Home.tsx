@@ -1,10 +1,10 @@
 //import { useState } from "react";
 //import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Header from "../components/Header";
-import BannerCard from "./BannerCard";
+// import BannerCard from "./BannerCard";
 import { Link } from "react-router-dom";
-import Banner from "../Assets/Banner.png";
-import Logo from "../Assets/AIR.png";
+import Banner from "../assets/Banner.png";
+import Logo from "../assets/AIR.png";
 import Footer from "./Footer";
 //import Services from "../components/Services";
 //import { Link } from "react-router-dom";

@@ -5,11 +5,11 @@ import NuotoLibero from "../assets/nuotoliberocard.png";
 import Funzionale from "../assets/functionalcard5.png";
 import Pilates from "../assets/pilatescard.png";
 import Jiujitsu from "../assets/jiujitsucard.png";
-import CorsoNuoto from "../Assets/corsonuotocard.png";
+import CorsoNuoto from "../assets/corsonuotocard.png";
 import GymDolce from "../assets/gymdolcecard.png";
 import AcquaGym from "../assets/acquagymcard.png";
 import HydroBike from "../assets/hydrobikecard.png";
-import CircuitGym from "../Assets/circuitgymcard.png";
+import CircuitGym from "../assets/circuitgymcard.png";
 
 function ServicesCard() {
   return (
