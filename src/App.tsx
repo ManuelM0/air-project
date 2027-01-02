@@ -6,6 +6,7 @@ import Contact from "./components/Contact";
 import CorsoNuoto from "./components/CorsoNuoto";
 import SalaPesi from "./components/SalaPesi";
 import PrivacyPolicy from "./components/PrivacyPolicy";
+
 function App() {
   return (
     <BrowserRouter>
