@@ -37,8 +37,8 @@ function Home() {
               Nuoto
             </h2>
             <ul className="mt-5 md:mt-2 relative flex flex-wrap md:grid-cols-2 gap-x-10 gap-y-10">
-              <li className="pr-10 pb-10 h-fit w-100 md:w-80 drop-shadow-2xl relative bg-white flex flex-col rounded-2xl hover:scale-105 duration-400">
-                <h1 className="text-left pl-5 font-semibold pt-2 h-fit text-4xl font-robotomono text-blue-400 w-fit">
+              <li className="pr-10 pb-10 h-fit w-90 md:w-80 drop-shadow-2xl relative bg-white flex flex-col rounded-2xl hover:scale-105 duration-400">
+                <h1 className="text-left pl-5 font-semibold pt-2 h-fit text-2xl md:text-4xl font-robotomono text-blue-400 w-fit">
                   Nuoto Libero
                 </h1>
                 {/* <h2 className="text-left pl-5 font-semibold pt-4 h-fit text-2xl font-robotomono w-fit">
@@ -51,41 +51,41 @@ function Home() {
                   Sabato 10:30 - 13:00
                 </h2> */}
               </li>
-              <li className=" md:ml-auto pr-10 pb-10 h-20 w-100 md:w-80 drop-shadow-2xl relative bg-white flex flex-col rounded-2xl hover:scale-105 duration-400">
-                <h1 className="text-left pl-5 font-semibold pt-2 h-10 text-4xl font-robotomono text-blue-400 w-fit">
+              <li className=" md:ml-auto pr-10 pb-10 h-20 w-90 md:w-80 drop-shadow-2xl relative bg-white flex flex-col rounded-2xl hover:scale-105 duration-400">
+                <h1 className="text-left pl-5 font-semibold pt-2 h-10 text-2xl md:text-4xl font-robotomono text-blue-400 w-fit">
                   Corso Adulti
                 </h1>
                 <h2 className="text-left pl-5 font-semibold pt-2 h-10 text-2xl font-robotomono w-fit"></h2>
                 <h2 className="text-left pl-5 font-semibold pt-2 h-10 text-2xl font-robotomono w-fit"></h2>
                 <h2 className="text-left pl-5 font-semibold pt-2 h-10 text-2xl font-robotomono w-fit"></h2>
               </li>
-              <li className="pr-10 pb-0 h-fit w-100 md:w-80 drop-shadow-2xl relative bg-white flex flex-col rounded-2xl hover:scale-105 duration-400">
-                <h1 className="text-left pl-5 font-semibold pt-2 h-fit text-4xl font-robotomono text-blue-400 w-fit">
+              <li className="pr-10 pb-0 h-fit w-90 md:w-80 drop-shadow-2xl relative bg-white flex flex-col rounded-2xl hover:scale-105 duration-400">
+                <h1 className="text-left pl-5 font-semibold pt-2 h-fit text-2xl md:text-4xl font-robotomono text-blue-400 w-fit">
                   Corso Bambini
                 </h1>
                 <h2 className="text-left pl-5 font-semibold pt-4 pb-5 h-fit text-2xl font-robotomono w-fit">
                   Dai 4 anni
                 </h2>
               </li>
-              <li className="md:ml-auto pr-10 pb-10 h-fit w-100 md:w-80 drop-shadow-2xl relative bg-white flex flex-col rounded-2xl hover:scale-105 duration-400">
-                <h1 className="text-left pl-5 font-semibold pt-2 h-fit text-4xl font-robotomono text-blue-400 w-fit">
+              <li className="md:ml-auto pr-10 pb-10 h-fit w-90 md:w-80 drop-shadow-2xl relative bg-white flex flex-col rounded-2xl hover:scale-105 duration-400">
+                <h1 className="text-left pl-5 font-semibold pt-2 h-fit text-2xl md:text-4xl font-robotomono text-blue-400 w-fit">
                   Nuoto Baby
                 </h1>
                 <h2 className="text-left pl-5 font-semibold pt-4 h-10 text-2xl font-robotomono w-fit">
                   0 - 3 anni
                 </h2>
               </li>
-              <li className="pr-10 pb-10 h-20 w-100 md:w-80 drop-shadow-2xl relative bg-white flex flex-col rounded-2xl hover:scale-105 duration-400">
+              <li className="pr-10 pb-10 h-20 w-90 md:w-80 drop-shadow-2xl relative bg-white flex flex-col rounded-2xl hover:scale-105 duration-400">
                 <h1 className="text-left pl-5 font-semibold pt-2 h-10 text-4xl font-robotomono text-blue-400 w-fit">
                   AcquaGym
                 </h1>
               </li>
-              <li className="md:ml-auto pr-10 pb-10 h-20 w-100 md:w-80 drop-shadow-2xl relative bg-white flex flex-col rounded-2xl hover:scale-105 duration-400">
+              <li className="md:ml-auto pr-10 pb-10 h-20 w-90 md:w-80 drop-shadow-2xl relative bg-white flex flex-col rounded-2xl hover:scale-105 duration-400">
                 <h1 className="text-left pl-5 font-semibold pt-2 h-10 text-4xl font-robotomono text-blue-400 w-fit">
                   Hydrobike
                 </h1>
               </li>
-              <li className="pr-10 pb-10 h-fit w-100 md:w-80 drop-shadow-2xl relative bg-white flex flex-col rounded-2xl hover:scale-105 duration-400">
+              <li className="pr-10 pb-10 h-fit w-90 md:w-80 drop-shadow-2xl relative bg-white flex flex-col rounded-2xl hover:scale-105 duration-400">
                 <h1 className="text-left pl-5 font-semibold pt-2 w-fit text-4xl font-robotomono text-blue-400 h-fit">
                   Nuoto Gestanti
                 </h1>
@@ -93,7 +93,7 @@ function Home() {
                   Martedì-Giovedì: 10:00
                 </h2> */}
               </li>
-              <li className="md:ml-auto pr-10 pb-10 h-fit w-100 md:w-80 drop-shadow-2xl relative bg-white flex flex-col rounded-2xl hover:scale-105 duration-400">
+              <li className="md:ml-auto pr-10 pb-10 h-fit w-90 md:w-80 drop-shadow-2xl relative bg-white flex flex-col rounded-2xl hover:scale-105 duration-400">
                 <h1 className="text-left pl-5 font-semibold pt-2 h-fit text-4xl font-robotomono text-blue-400 w-fit">
                   Swim Training
                 </h1>
@@ -104,7 +104,7 @@ function Home() {
                   Sabato: 13:00
                 </h2> */}
               </li>
-              <li className="pr-10 pb-10 h-fit w-100 md:w-80 drop-shadow-2xl relative bg-white flex flex-col rounded-2xl hover:scale-105 duration-400">
+              <li className="pr-10 pb-10 h-fit w-90 md:w-80 drop-shadow-2xl relative bg-white flex flex-col rounded-2xl hover:scale-105 duration-400">
                 <h1 className="text-left pl-5 font-semibold pt-2 h-fit text-4xl font-robotomono text-blue-400 w-fit">
                   Nuoto Master
                 </h1>
@@ -112,12 +112,12 @@ function Home() {
                   Lunedì-Mercoledì-Venerdì: 13:15/19:30
                 </h2> */}
               </li>
-              <li className="md:ml-auto pr-10 pb-10 h-fit w-100 md:w-80 drop-shadow-2xl relative bg-white flex flex-col rounded-2xl hover:scale-105 duration-400">
+              <li className="md:ml-auto pr-10 pb-10 h-fit w-90 md:w-80 drop-shadow-2xl relative bg-white flex flex-col rounded-2xl hover:scale-105 duration-400">
                 <h1 className="text-left pl-5 font-semibold pt-2 h-fit text-4xl font-robotomono text-blue-400 w-fit">
                   Nuoto Agonistico
                 </h1>
               </li>
-              <li className="md:ml-auto pr-10 pb-10 h-fit w-100 md:w-80 drop-shadow-2xl relative bg-white flex flex-col rounded-2xl hover:scale-105 duration-400">
+              <li className="md:ml-auto pr-10 pb-10 h-fit w-90 md:w-80 drop-shadow-2xl relative bg-white flex flex-col rounded-2xl hover:scale-105 duration-400">
                 <h1 className="text-left pl-5 font-semibold pt-2 h-fit text-4xl font-robotomono text-blue-400 w-fit">
                   idrokinesi Terapia
                 </h1>
