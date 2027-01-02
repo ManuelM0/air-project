@@ -104,9 +104,8 @@ function Footer() {
           Lavora con noi
         </li>
         <Link
-          to="/air-project/privacypolicy"
-          className="cursor-pointer group duration-800"
-          target="_blank"
+          to="/air-project/privacy"
+          className=""
           style={{
             display: "flex",
             alignItems: "center",
