@@ -11,7 +11,7 @@ function App() {
   return (
     <BrowserRouter>
       <Routes>
-        <Route path="/air-project" element={<Home />}></Route>
+        <Route path="/air-project/" element={<Home />}></Route>
         <Route path="/air-project/servizi" element={<Services />}></Route>
         <Route path="/air-project/contatti" element={<Contact />}></Route>
         <Route path="/air-project/corsonuoto" element={<CorsoNuoto />}></Route>
