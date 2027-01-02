@@ -151,10 +151,10 @@ function Home() {
                   <h1 className="text-left pl-5 font-semibold pt-2 h-fit text-2xl md:text-4xl font-robotomono text-orange-400 w-fit">
                     Sala Pesi
                   </h1>
-                  <h2 className="text-left pl-5 font-semibold pt-2 h-fit text-2xl md:text-4xl font-robotomono w-fit">
+                  <h2 className="text-left pl-5 font-semibold pt-2 h-fit text-2xl md:text-3xl font-robotomono w-fit">
                     Lun-Ven 6:30 - 21:45
                   </h2>
-                  <h2 className="text-left pl-5 pb-5 font-semibold pt-2 h-fit text-2xl md:text-4xl font-robotomono w-fit">
+                  <h2 className="text-left pl-5 pb-5 font-semibold pt-2 h-fit text-2xl md:text-3xl font-robotomono w-fit">
                     Sabato 6:45 - 19:00
                   </h2>
                 </li>
